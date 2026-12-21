@@ -1,7 +1,7 @@
 {
   "name": "user-intuition",
   "metadata": {
-    "description": "Qualitative research with real people: AI-moderated interviews, 4M+ vetted panel, 80+ languages."
+    "description": "Qualitative research with real people: AI-moderated user and customer interviews, 4M+ vetted panel. Participants agree to a consent step before every interview."
   },
   "owner": {
     "name": "User Intuition",
@@ -13,7 +13,7 @@
       "name": "user-intuition-research",
       "displayName": "User Intuition",
       "source": "./plugins/user-intuition-research",
-      "description": "Qualitative research with real people: AI-moderated interviews, 4M+ vetted panel, 80+ languages.",
+      "description": "Qualitative research with real people: AI-moderated user and customer interviews, 4M+ vetted panel. Participants agree to a consent step before every interview.",
       "author": {
         "name": "User Intuition",
         "url": "https://www.userintuition.ai"

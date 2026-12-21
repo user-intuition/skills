@@ -8,7 +8,7 @@ User Intuition
 
 ## One-line description
 
-Qualitative research with real people: AI-moderated interviews, 4M+ vetted panel, 80+ languages.
+Qualitative research with real people: AI-moderated user and customer interviews, 4M+ vetted panel.
 
 ## Category / tags
 
