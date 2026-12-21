@@ -12,6 +12,10 @@ These are Agent Skills for running qualitative research with [User Intuition](ht
 
 **Guides:** [Set up User Intuition in Claude](https://www.userintuition.ai/reference-guides/claude-mcp-customer-research-setup/) · [Skills docs](https://docs.userintuition.ai/skills/overview) · [How quality is controlled](https://www.userintuition.ai/quality/) · [Pricing](https://www.userintuition.ai/pricing/)
 
+**Try it on Glama:** browse the tools, check the quality score, and test the server in the [MCP Inspector](https://glama.ai/mcp/inspector) from its [Glama listing](https://glama.ai/mcp/connectors/ai.userintuition/research).
+
+[![User Intuition MCP connector](https://glama.ai/mcp/connectors/ai.userintuition/research/badges/score.svg)](https://glama.ai/mcp/connectors/ai.userintuition/research)
+
 ## Example run
 
 This is the shape of a run. The prompt is illustrative; the findings come from the public [Walmart shopper study](https://www.userintuition.ai/preview/).
