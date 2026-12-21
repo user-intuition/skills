@@ -2,6 +2,11 @@
 
 Versions follow the plugin version in `plugins/user-intuition-research/.claude-plugin/plugin.json`.
 
+## 1.6.5: participant consent and search words
+
+- The Claude plugin description, the marketplace entry and both READMEs state participant consent: "Participants agree to a consent step before every interview." Anthropic's automatic directory check blocked the 2026-11-27 version with "Watches or records someone else; nothing says they are told." Kevin confirmed the sentence holds for every interview (2026-12-21).
+- New one-line description everywhere, from the listing kit (Kevin 2026-12-21): "Qualitative research with real people: AI-moderated user and customer interviews, 4M+ vetted panel." Directories match searches on the short description, and we were absent for "customer interviews". "80+ languages" stays in every longer field.
+
 ## 1.6.4: listing kit copy
 
 - New one-line description everywhere, from the listing kit: "Qualitative research with real people: AI-moderated interviews, 4M+ vetted panel, 80+ languages." It names the panel and languages, which directories and agents match on; the old line named neither. `scripts/check-skills.mjs` still enforces one line across manifests, the README and the listing draft.

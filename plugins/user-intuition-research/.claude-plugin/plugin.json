@@ -1,8 +1,8 @@
 {
   "name": "user-intuition-research",
   "displayName": "User Intuition",
-  "version": "1.6.4",
-  "description": "Qualitative research with real people: AI-moderated interviews, 4M+ vetted panel, 80+ languages.",
+  "version": "1.6.5",
+  "description": "Qualitative research with real people: AI-moderated user and customer interviews, 4M+ vetted panel. Participants agree to a consent step before every interview.",
   "author": {
     "name": "User Intuition",
     "email": "support@userintuition.ai",

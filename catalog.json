@@ -1,7 +1,7 @@
 {
   "name": "User Intuition",
-  "description": "Qualitative research with real people: AI-moderated interviews, 4M+ vetted panel, 80+ languages.",
-  "version": "1.6.4",
+  "description": "Qualitative research with real people: AI-moderated user and customer interviews, 4M+ vetted panel.",
+  "version": "1.6.5",
   "repository": "https://github.com/user-intuition/skills",
   "skills": [
     {
