@@ -9,7 +9,8 @@ name: Sync docs, website and ChatGPT plugin
 #
 # Needs the DISCOVERY_SYNC_TOKEN secret: a token that can push branches, open
 # and merge PRs in Pen-and-Paper-AI/userintuition-docs, Pen-and-Paper-AI/userintuition-website
-# and Pen-and-Paper-AI/userintuition-mcpserver-ts.
+# and Pen-and-Paper-AI/userintuition-mcpserver-ts. Reading the docs drift check
+# also needs Checks: read for userintuition-docs.
 on:
   push:
     branches: [main]
@@ -28,7 +29,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  sync:
+  validate:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
@@ -37,6 +38,15 @@ jobs:
         with:
           node-version: 20
       - run: npm test
+
+  sync:
+    needs: validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
       - name: Check out the docs
         uses: actions/checkout@v4
         with:
@@ -111,9 +121,8 @@ jobs:
           echo "Merged $repo#$pr at ${sha::7}"
 
   openai-plugin:
-    # Runs after the sync job's npm test, so it never pushes skills that fail validation.
-    needs: sync
-    if: github.ref == 'refs/heads/main'
+    # The docs deployment and its drift check do not gate ChatGPT skill sync.
+    needs: validate
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
