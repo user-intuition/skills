@@ -2,14 +2,14 @@
 
 Versions follow the plugin version in `plugins/user-intuition-research/.claude-plugin/plugin.json`.
 
-## Unreleased
+## 1.6.7: default MCP connection
 
-- Document the hosted 38-tool default and how to connect to the full catalog.
+- Bundle the hosted 38-tool default connection in the Claude plugin.
 - Use the default catalog's study customization, report polling, and Hub chat tools in the workflow skills.
 
-## 1.6.6: full catalog in the Claude plugin
+## 1.6.6: bundled MCP connections
 
-- The existing Claude plugin declares the full hosted catalog as its bundled connection. The setup skill uses the connection already installed in the client.
+- The setup skill uses the connection already installed in the client.
 - The Cursor plugin uses its own config file for the default hosted catalog.
 
 ## 1.6.5: participant consent and search words
