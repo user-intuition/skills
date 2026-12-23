@@ -68,6 +68,12 @@ claude mcp add userintuition -- npx -y @userintuition-ai/mcp@latest
 
 with `USERINTUITION_API_KEY` set (get a key from your [dashboard](https://app.userintuition.ai)).
 
+### Choose a hosted MCP catalog
+
+The bundled connection and the setup commands above use `https://mcp.userintuition.ai/mcp`. It advertises 38 tools for study design, recruiting, fielding, reports, and research search. `/research/mcp` advertises the same tools.
+
+For webhooks, external-panel administration, advanced exports, or advanced Research Hub operations, add `https://mcp.userintuition.ai/full/mcp` as a separate remote MCP connection in your client. Give it a distinct name such as **User Intuition (Full)**, complete browser sign-in for that URL, and select the full connection when you need one of its 80 tools. Workspace permissions still apply.
+
 ## The skills
 
 | Skill | Outcome |
