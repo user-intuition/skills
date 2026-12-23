@@ -15,18 +15,11 @@ If the user gives a direct instruction, follow it. These steps are the default w
 Call `get_account`. It is read-only.
 
 - **It returns an account:** say which account and organization you see. If the person belongs to more than one organization, call `list_organizations` and ask which workspace to use. Carry that `organization_id` forward.
-- **The tools are missing, or the call fails with an authorization error:** the MCP connection is not signed in yet. Tell them how to connect in the client they are using, then stop until they say it is done:
-  - **Claude Code:** run `/mcp`, select `user-intuition`, and complete the browser sign-in.
-  - **Claude Desktop or claude.ai:** open Settings, then Connectors, and connect User Intuition.
-  - **ChatGPT:** install User Intuition from the ChatGPT plugin directory (https://chatgpt.com/plugins/plugin_asdk_app_6ad5de9718bc8191bf0a468cb455fed1) and sign in. On a Business, Enterprise, or Edu workspace, an admin may need to enable it first.
-  - **Codex:** run `codex mcp login user-intuition` and complete the browser sign-in. If the server is not added yet, run `codex mcp add user-intuition --url https://mcp.userintuition.ai/mcp` first.
-  - **Cursor or another MCP client:** add `https://mcp.userintuition.ai/mcp` as a remote MCP server and complete the browser sign-in.
+- **The tools are missing, or the call fails with an authorization error:** ask the user to enable the User Intuition connection in their client and complete browser sign-in. For Claude Code, open `/mcp` and select the bundled `user-intuition` connection. Once they finish, call `get_account` again.
 
 Never ask the user to paste a password, API key, token, or authorization code into the chat. Sign-in happens in their browser.
 
-### Use the full catalog when needed
-
-The hosted `/mcp` connection advertises 38 tools for everyday research. If the user's requested workflow needs a tool unavailable there, such as advanced exports, webhooks, external-panel administration, or advanced Hub operations, guide them to add `https://mcp.userintuition.ai/full/mcp` as a separate remote connector and sign in for that URL. It advertises all 80 tools. Have them select the full connection in their client and wait until the required tool appears in discovery. Account and workspace permissions still apply.
+Use the tools advertised by the active User Intuition connection. If a requested operation is unavailable, explain the limitation to the user and continue with the available steps they requested.
 
 ### Check what the selected plan allows
 
