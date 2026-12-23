@@ -2,7 +2,7 @@
 
 Qualitative research with real people: AI-moderated user and customer interviews, 4M+ vetted panel. Run user interviews, customer interviews, concept tests and prototype tests from your AI agent.
 
-Ask your agent to run a concept test with 20 frozen-dinner buyers, find out why shoppers trade down to a store brand, or learn why trial users of your app don't activate. It drafts the study, shows you the plan and the cost, and once you confirm, it fields AI-moderated interviews (typically 20–30 minutes) and returns findings with verbatim quotes. Participants agree to a consent step before every interview.
+Ask your agent to run a concept test with 20 frozen-dinner buyers, find out why shoppers trade down to a store brand, or learn why trial users of your app don't activate. It drafts the study, shows you the plan and the cost, and fields AI-moderated interviews (typically 20–30 minutes) after plan approval and either Wallet automation authorization or separate launch confirmation, then returns findings with verbatim quotes. Participants agree to a consent step before every interview.
 Interviews ladder 5–7 levels deep, from what people did to why it matters to them. Participants come from a vetted 4M+ consumer panel or from your own customers, by voice, chat or video in 80+ languages.
 No account yet? Ask for help with any research question: the `user-research` skill plans the study or synthesizes research you already have, then fields it with real people when you're ready.
 
@@ -22,7 +22,7 @@ This is the shape of a run. The prompt is illustrative; the findings come from t
 
 1. **Prompt.** "Find out where Walmart shoppers get stuck on a trip, and whether it changes whether they come back."
 2. **Saved plan.** The agent drafts the study from the brief (audience, screener, discussion guide) and shows you the saved plan before anything is fielded.
-3. **Estimate.** For a panel study it gets a quote and stops. Nothing launches, and nothing is spent, until you approve the plan and the quote. The cost depends on audience and size; see [pricing](https://www.userintuition.ai/pricing/).
+3. **Estimate and launch.** For a panel study, `estimate_panel` gets a read-only quote. After current-plan approval, `launch_panel` can field one cycle within the workspace cap immediately if an owner or admin enabled automatic launches in Wallet. Otherwise it returns a preview and waits for separate human approval. Supply an idempotency key for the intended launch and reuse it for retries. The cost depends on audience and size; see [pricing](https://www.userintuition.ai/pricing/).
 4. **Findings excerpt.** From 43 interviewed shoppers, each finding linked back to what participants said:
    - 34 of 43 hit at least one obstacle on their trip.
    - 36 of 43 will shop there again.

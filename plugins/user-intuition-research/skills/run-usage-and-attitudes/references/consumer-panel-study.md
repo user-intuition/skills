@@ -37,9 +37,12 @@ launching directly. Each launch fields exactly one country; never infer it.
    construct them in the host.
 2. `design-screeners` for the behavioral criteria above, if the plan needs them
    sharpened.
-3. `field-a-panel` to estimate and launch. Every launch stops for human review of
+3. `field-a-panel` to estimate and launch. Keep human review of
    the saved plan and the complete quote. Approval of the plan is not approval to
-   spend.
+   spend. With owner- or admin-enabled Wallet automation, `launch_panel` can launch
+   one cycle within the workspace cap on its first call. Otherwise it returns a
+   preview for separate human approval through the App or chat. Use a current
+   estimate and an idempotency key; do not call it just to inspect a quote.
 
 Describe the participants as people from a vetted 4M+ consumer panel. Business and
 professional audiences are recruited to order per study; never describe them as

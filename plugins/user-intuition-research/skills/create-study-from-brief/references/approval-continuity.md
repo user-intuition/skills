@@ -33,7 +33,14 @@ verified, return the current affected details and obtain fresh approval.
 Any change to the plan, audience, screeners, concepts, country, recruitment
 settings, or estimate invalidates the approval for that affected action. A plan
 approval never doubles as approval to spend. A Panel launch still requires the
-complete current `estimate_panel` result and separate explicit launch approval.
+complete current `estimate_panel` result. When an owner or admin enabled automatic
+launches in Wallet, that setting authorizes one cycle within the workspace cap
+without a separate per-launch confirmation; it does not replace current-plan
+approval. Otherwise, obtain separate explicit launch approval through the returned
+App or chat preview. `launch_panel` can spend on its first call: use
+`estimate_panel` for a read-only quote and supply an `idempotency_key` when ready
+to launch. Reuse that key for retries of the same request. Never enable automation
+or change its cap to bypass an approval or a denied launch.
 
 ## Interrupted writes
 
