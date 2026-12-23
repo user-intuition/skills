@@ -2,7 +2,7 @@
 
 Qualitative research with real people: AI-moderated user and customer interviews, 4M+ vetted panel. Run user interviews, customer interviews, concept tests and prototype tests from your AI agent.
 
-Ask your agent to run a concept test with 20 frozen-dinner buyers, find out why shoppers trade down to a store brand, or learn why trial users of your app don't activate. It drafts the study, shows you the plan and the cost, and fields AI-moderated interviews after plan approval and either Wallet automation authorization or separate launch confirmation (typically 20–30 minutes) and returns findings with verbatim quotes. Participants agree to a consent step before every interview.
+Ask your agent to run a concept test with 20 frozen-dinner buyers, find out why shoppers trade down to a store brand, or learn why trial users of your app don't activate. It drafts the study, shows you the plan and the cost, and fields AI-moderated interviews (typically 20–30 minutes) after plan approval and either Wallet automation authorization or separate launch confirmation, then returns findings with verbatim quotes. Participants agree to a consent step before every interview.
 Interviews ladder 5–7 levels deep, from what people did to why it matters to them. Participants come from a vetted 4M+ consumer panel or from your own customers, by voice, chat or video in 80+ languages.
 No account yet? Ask for help with any research question: the `user-research` skill plans the study or synthesizes research you already have, then fields it with real people when you're ready.
 
@@ -31,16 +31,16 @@ This is the shape of a run. The prompt is illustrative; the findings come from t
 
 ## Install
 
-Every surface uses the same hosted MCP server (`https://mcp.userintuition.ai/mcp`, browser sign-in) and the same skill files. After installing, ask your agent: **"Help me get started with User Intuition."** The `setup` skill checks the connection and routes you to the right workflow.
+The skills work across the clients below. The Claude plugin bundles the full User Intuition catalog and uses browser sign-in. After installing, ask your agent: **"Help me get started with User Intuition."** The `setup` skill checks the connection and routes you to the right workflow.
 
 | Agent | Skills | MCP connection |
 |-------|--------|----------------|
 | **Claude Code** | `/plugin marketplace add user-intuition/skills`, then `/plugin install user-intuition-research@user-intuition` | Bundled with the plugin. Run `/mcp`, select `user-intuition`, and sign in. |
-| **Claude Desktop / claude.ai** | Download a skill ZIP from [Releases](https://github.com/user-intuition/skills/releases) and upload it in Settings → Capabilities → Skills. One ZIP per skill; the bundle ZIP holds all of them. | Settings → Connectors → add a custom connector with `https://mcp.userintuition.ai/mcp`. |
-| **Codex** | `npx skills add user-intuition/skills -a codex` | `codex mcp add user-intuition --url https://mcp.userintuition.ai/mcp`, then `codex mcp login user-intuition`. |
-| **Cursor** | Install the plugin defined in [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json), or `npx skills add user-intuition/skills -a cursor` | Bundled with the plugin, or add `https://mcp.userintuition.ai/mcp` under Settings → MCP. Sign in when prompted. |
-| **ChatGPT** | Install [User Intuition from the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6ad5de9718bc8191bf0a468cb455fed1) in one click. The skills ship inside the plugin. | Bundled with the plugin. Sign in when prompted. Without the plugin, add `https://mcp.userintuition.ai/mcp` as a custom MCP connector in Settings → Apps & Connectors (developer mode). |
-| **Any other agent** | `npx skills add user-intuition/skills` (pick your agent when asked, or pass `-a <agent>`) | Add `https://mcp.userintuition.ai/mcp` as a remote MCP server in your client. |
+| **Claude Desktop / claude.ai** | Install **User Intuition Research** from the Claude Directory. | Use the bundled User Intuition connection and sign in when prompted. |
+| **Codex** | `npx skills add user-intuition/skills -a codex` | Sign in to the User Intuition connection in Codex. |
+| **Cursor** | Install the plugin defined in [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json), or `npx skills add user-intuition/skills -a cursor` | Bundled with the plugin. Sign in when prompted. |
+| **ChatGPT** | Install [User Intuition from the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6ad5de9718bc8191bf0a468cb455fed1) in one click. The skills ship inside the plugin. | Bundled with the plugin. Sign in when prompted. |
+| **Any other agent** | `npx skills add user-intuition/skills` (pick your agent when asked, or pass `-a <agent>`) | Sign in to the User Intuition connection in your client. |
 
 Install a single skill with `npx skills add user-intuition/skills -s create-study-from-brief`. To build the Desktop ZIPs yourself, run `node scripts/build-desktop-zip.mjs` (output in `dist/`).
 
@@ -52,27 +52,9 @@ Each skill is a standalone Markdown file under `plugins/user-intuition-research/
 
 ## Connect your account
 
-The Claude plugin includes the hosted MCP connection:
+The Claude plugin connects to `https://mcp.userintuition.ai/full/mcp` and advertises 80 tools. Sign in to the bundled User Intuition connection. In Claude Code, open `/mcp` and select `user-intuition`. Claude handles authorization in your browser.
 
-```text
-https://mcp.userintuition.ai/mcp
-```
-
-After installing the plugin, open `/mcp`, select `user-intuition`, and complete the browser-based OAuth flow. Claude stores and refreshes the resulting token securely.
-
-If you prefer a local stdio connection instead of the bundled hosted connection, disable the plugin-provided MCP and use:
-
-```bash
-claude mcp add userintuition -- npx -y @userintuition-ai/mcp@latest
-```
-
-with `USERINTUITION_API_KEY` set (get a key from your [dashboard](https://app.userintuition.ai)).
-
-### Choose a hosted MCP catalog
-
-The bundled connection and the setup commands above use `https://mcp.userintuition.ai/mcp`. It advertises 38 tools for study design, recruiting, fielding, reports, and research search. `/research/mcp` advertises the same tools.
-
-For webhooks, external-panel administration, advanced exports, or advanced Research Hub operations, add `https://mcp.userintuition.ai/full/mcp` as a separate remote MCP connection in your client. Give it a distinct name such as **User Intuition (Full)**, complete browser sign-in for that URL, and select the full connection when you need one of its 80 tools. Workspace permissions still apply.
+Your workspace plan and permissions determine which actions you can take. Paid recruiting, invitations, and destructive actions retain their approval steps.
 
 ## The skills
 

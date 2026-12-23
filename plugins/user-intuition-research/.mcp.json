@@ -2,7 +2,7 @@
   "mcpServers": {
     "user-intuition": {
       "type": "http",
-      "url": "https://mcp.userintuition.ai/mcp"
+      "url": "https://mcp.userintuition.ai/full/mcp"
     }
   }
 }

@@ -193,6 +193,18 @@ if (JSON.stringify(relative) !== JSON.stringify(nestedCursor)) {
   errors.push(`${pluginDir}.cursor-plugin/plugin.json must match .cursor-plugin/plugin.json with paths relative to the plugin folder`);
 }
 
+for (const [client, configPath, url] of [
+  ['Claude', join(pluginDir, '.mcp.json'), 'https://mcp.userintuition.ai/full/mcp'],
+  ['Cursor', rootCursor.mcpServers, 'https://mcp.userintuition.ai/mcp'],
+]) {
+  const config = JSON.parse(readFileSync(join(root, configPath), 'utf8'));
+  const servers = Object.entries(config.mcpServers ?? {});
+  if (servers.length !== 1 || servers[0][0] !== 'user-intuition' ||
+      servers[0][1].type !== 'http' || servers[0][1].url !== url) {
+    errors.push(`${client} must declare one User Intuition HTTP server at ${url}`);
+  }
+}
+
 // Everything a skill installs: its SKILL.md, the shared references, and each skill's vendored copies.
 const sharedReferencesRoot = join(root, pluginDir, 'references');
 const installed = [

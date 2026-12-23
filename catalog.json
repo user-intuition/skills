@@ -1,7 +1,7 @@
 {
   "name": "User Intuition",
   "description": "Qualitative research with real people: AI-moderated user and customer interviews, 4M+ vetted panel.",
-  "version": "1.6.5",
+  "version": "1.6.6",
   "repository": "https://github.com/user-intuition/skills",
   "skills": [
     {
@@ -258,7 +258,7 @@
         "get_account",
         "list_organizations"
       ],
-      "sha256": "57ca43802fb62705368ffc59b03b9c5f803a449f87c189f21e7bc080164195fe",
+      "sha256": "4d8db6b5525c982cc20ee0479e5ba86e24c8e310c23405a38cc2b1140bff734e",
       "url": "https://raw.githubusercontent.com/user-intuition/skills/main/plugins/user-intuition-research/skills/setup/SKILL.md",
       "documentation": "https://docs.userintuition.ai/skills/setup"
     },
