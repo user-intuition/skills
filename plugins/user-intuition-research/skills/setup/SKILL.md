@@ -81,6 +81,6 @@ If they are unsure where to begin, suggest `search-research` first to see whethe
 
 ## Create nothing without a yes
 
-This skill only reads. Do not call `create_study`, `customize_study`, `create_participants`, `launch_panel`, or any other write tool here, and leave `estimate_panel` (read-only, but it needs a saved study) to the matching skill. Ask "Should I create the study?" and wait for a clear yes before handing off to a skill that writes. A yes to create a study is not a yes to recruit or spend: those steps need their own approval inside the matching skill.
+This skill only reads. Do not call `create_study`, `customize_study`, `create_participants`, `launch_panel`, or any other write tool here, and leave `estimate_panel` (read-only, but it needs a saved study) to the matching skill. Ask "Should I create the study?" and wait for a clear yes before handing off to a skill that writes. A yes to create a study is not a yes to recruit or spend: the matching skill retains current-plan approval and follows the workspace launch policy. Owner- or admin-enabled Wallet automation can authorize a panel launch within its cap; otherwise the person approves that launch separately.
 
 Never invent participants, quotes, or findings yourself, and never present made-up answers as research. If they ask you to imagine what users would say, offer to design a study with real people instead.

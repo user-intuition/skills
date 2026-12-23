@@ -28,7 +28,7 @@
         "get_job",
         "get_study"
       ],
-      "sha256": "9b517a54c6328b303e6f73e36831be62efc1ded792a89e2f41c9bd9fe6e894f6",
+      "sha256": "09d5af56a81be730e5eefd44ea2ad498019284fda2c48976d3a3bed751bf7131",
       "url": "https://raw.githubusercontent.com/user-intuition/skills/main/plugins/user-intuition-research/skills/create-study-from-brief/SKILL.md",
       "documentation": "https://docs.userintuition.ai/skills/create-study-from-brief"
     },
@@ -67,7 +67,7 @@
         "resume_study",
         "stop_study"
       ],
-      "sha256": "05c7ed0bf18dfc851ac48472615445a96baf5f7884fe07bfb10f99be3cfff0a3",
+      "sha256": "7d14f4732c9ea375b11cac063d0ccdfc367a9dc3cba10d0c366c1f5c1459e60c",
       "url": "https://raw.githubusercontent.com/user-intuition/skills/main/plugins/user-intuition-research/skills/field-a-panel/SKILL.md",
       "documentation": "https://docs.userintuition.ai/skills/field-a-panel"
     },
@@ -258,7 +258,7 @@
         "get_account",
         "list_organizations"
       ],
-      "sha256": "8c304c7fbc217496bbed289edb6904c7940bc71a3745a4552a49b9994c08b250",
+      "sha256": "57ca43802fb62705368ffc59b03b9c5f803a449f87c189f21e7bc080164195fe",
       "url": "https://raw.githubusercontent.com/user-intuition/skills/main/plugins/user-intuition-research/skills/setup/SKILL.md",
       "documentation": "https://docs.userintuition.ai/skills/setup"
     },

@@ -6,6 +6,8 @@
 
 An agent turns a plain consumer question into a real interview study, shows the plan and the quote, waits for a human yes, and comes back with findings tied to what real people said.
 
+This demo shows the manual approval path, with automatic launches disabled in Wallet. With owner- or admin-enabled automation, the first `launch_panel` call can launch within the workspace cap; use `estimate_panel` for a read-only quote.
+
 ## Storyboard
 
 | # | Time | Screen | Action | On-screen caption (optional) |
