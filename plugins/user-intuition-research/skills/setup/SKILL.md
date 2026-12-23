@@ -24,6 +24,10 @@ Call `get_account`. It is read-only.
 
 Never ask the user to paste a password, API key, token, or authorization code into the chat. Sign-in happens in their browser.
 
+### Use the full catalog when needed
+
+The hosted `/mcp` connection advertises 38 tools for everyday research. If the user's requested workflow needs a tool unavailable there, such as advanced exports, webhooks, external-panel administration, or advanced Hub operations, guide them to add `https://mcp.userintuition.ai/full/mcp` as a separate remote connector and sign in for that URL. It advertises all 80 tools. Have them select the full connection in their client and wait until the required tool appears in discovery. Account and workspace permissions still apply.
+
 ### Check what the selected plan allows
 
 Read `billing.plan_slug` from `get_account` in the selected workspace. If it is absent, null, or unrecognized, check the dashboard Wallet or ask the user to confirm the plan before using a plan-dependent tool. A role, API-key scope, credit balance, or payment method does not tell you the plan.
