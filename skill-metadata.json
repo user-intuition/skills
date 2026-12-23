@@ -2,9 +2,8 @@
   "create-study-from-brief": {
     "primaryTools": [
       "create_study",
-      "queue_customize_study",
-      "get_customize_study_job",
       "customize_study",
+      "get_job",
       "get_study"
     ]
   },
@@ -52,10 +51,9 @@
     "primaryTools": [
       "generate_report",
       "get_study_report",
+      "get_job",
       "get_interview",
-      "get_report_job",
       "chat_research_session",
-      "queue_research_chat",
       "view_research_answer"
     ]
   },

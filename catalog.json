@@ -10,10 +10,9 @@
       "tools": [
         "generate_report",
         "get_study_report",
+        "get_job",
         "get_interview",
-        "get_report_job",
         "chat_research_session",
-        "queue_research_chat",
         "view_research_answer"
       ],
       "sha256": "e43f265c5e09a0f6c8deb7010993c98954fd08f0cee2030d1f1c7003a853cda5",
@@ -25,9 +24,8 @@
       "description": "Use when the user wants to create a User Intuition interview study (user interviews, customer interviews, market research, concept or prototype tests with real people) from a brief, goal, problem, or research idea.",
       "tools": [
         "create_study",
-        "queue_customize_study",
-        "get_customize_study_job",
         "customize_study",
+        "get_job",
         "get_study"
       ],
       "sha256": "9b517a54c6328b303e6f73e36831be62efc1ded792a89e2f41c9bd9fe6e894f6",
