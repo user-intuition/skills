@@ -7,6 +7,11 @@ Versions follow the plugin version in `plugins/user-intuition-research/.claude-p
 - Document the hosted 38-tool default and how to connect to the full catalog.
 - Use the default catalog's study customization, report polling, and Hub chat tools in the workflow skills.
 
+## 1.6.6: full catalog in the Claude plugin
+
+- The existing Claude plugin declares the full hosted catalog as its bundled connection. The setup skill uses the connection already installed in the client.
+- The Cursor plugin uses its own config file for the default hosted catalog.
+
 ## 1.6.5: participant consent and search words
 
 - The Claude plugin description, the marketplace entry and both READMEs state participant consent: "Participants agree to a consent step before every interview." Anthropic's automatic directory check blocked the 2026-11-27 version with "Watches or records someone else; nothing says they are told." Kevin confirmed the sentence holds for every interview (2026-12-21).
