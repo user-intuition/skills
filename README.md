@@ -31,7 +31,7 @@ This is the shape of a run. The prompt is illustrative; the findings come from t
 
 ## Install
 
-The skills work across the clients below. The Claude plugin bundles the full User Intuition catalog and uses browser sign-in. After installing, ask your agent: **"Help me get started with User Intuition."** The `setup` skill checks the connection and routes you to the right workflow.
+The skills work across the clients below. The Claude plugin bundles the default User Intuition MCP connection and uses browser sign-in. After installing, ask your agent: **"Help me get started with User Intuition."** The `setup` skill checks the connection and routes you to the right workflow.
 
 | Agent | Skills | MCP connection |
 |-------|--------|----------------|
@@ -52,7 +52,7 @@ Each skill is a standalone Markdown file under `plugins/user-intuition-research/
 
 ## Connect your account
 
-The Claude plugin connects to `https://mcp.userintuition.ai/full/mcp` and advertises 80 tools. Sign in to the bundled User Intuition connection. In Claude Code, open `/mcp` and select `user-intuition`. Claude handles authorization in your browser.
+The Claude plugin connects to `https://mcp.userintuition.ai/mcp` and advertises 38 tools. Sign in to the bundled User Intuition connection. In Claude Code, open `/mcp` and select `user-intuition`. Claude handles authorization in your browser.
 
 Your workspace plan and permissions determine which actions you can take. Paid recruiting, invitations, and destructive actions retain their approval steps.
 
